@@ -1,5 +1,7 @@
 # EGA en français : les *Éléments de géométrie algébrique* de Grothendieck, édition diplomatique et édition corrigée
 
+**À lire en ligne :** EGA ([français](https://kokunoyumeto.github.io/ega-fga-sga/fr/ega/)). Sur le site, chaque énoncé et chaque paragraphe numéroté a sa propre adresse, les renvois sont des liens et le texte se cherche ; le site est construit à partir de ce dépôt.
+
 Une transcription en LaTeX des *Éléments de géométrie algébrique* (EGA) d'Alexandre Grothendieck, rédigés avec la
 collaboration de Jean Dieudonné et publiés dans les *Publications mathématiques de l'IHÉS* 4, 8, 11, 17, 20, 24, 28
 et 32 (1960–1967) : EGA I, II, III (deux parties) et IV (quatre parties), chapitre 0 compris, en deux éditions. L'édition diplomatique reproduit le texte imprimé, coquilles comprises ; l'édition corrigée les
