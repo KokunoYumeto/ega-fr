@@ -20,8 +20,10 @@ imprimés, par Claude Opus 5.5 (Anthropic, effort non enregistré) ; l'historiqu
 corrections de transcription entrent dans les deux éditions ; l'édition diplomatique garde les coquilles de
 l'imprimé.
 
-Les **Notes mathématiques**, un texte séparé de 54 notices, exposent les hypothèses, arguments et références utiles
-à l'édition corrigée, y compris les errata publiés par les auteurs.
+Les **Notes mathématiques**, un texte séparé de 57 notices, exposent les hypothèses, arguments et références utiles
+à l'édition corrigée, y compris les errata publiés par les auteurs. Trois notices (IV, 16.1.2 ; IV, 19.5.6 (ii) ; Err. IV, 12 et 13),
+ajoutées le 30 novembre 2026, sont de Claude Opus 5.5 (effort max), d'après nos articles
+[hexagon:2611.01483](https://hexagonmath.org/2611.01483) et [hexagon:2611.01486](https://hexagonmath.org/2611.01486).
 
 ## État
 
