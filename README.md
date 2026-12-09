@@ -30,7 +30,8 @@ d'une relecture des sources, puis vérifiée sur la numérisation de l'imprimé.
 ## État
 
 La transcription est complète. Des erreurs peuvent subsister ; la vérification page par page se poursuit. Les PDF de la
-publication du 15 novembre 2026 contiennent les corrections de novembre.
+publication du 15 novembre 2026 contiennent les corrections de novembre. Les Notes mathématiques ont été reconstruites le 9 décembre 2026 (58 notices) ; la version
+du 15 novembre reste téléchargeable dans la même publication.
 
 ## Autres éditions d'EGA
 
@@ -57,7 +58,7 @@ Lecteurs PDF de la publication du [15 novembre 2026](https://github.com/KokunoYu
 |---|---|---|---|
 | EGA 0–IV, lecteur cumulatif, édition corrigée | [PDF](https://github.com/KokunoYumeto/ega-fr/releases/download/ega-fr-2026-11-15/EGA_French_Current_Cumulative_Reader.pdf) | [LaTeX](https://github.com/KokunoYumeto/ega-fr/releases/download/ega-fr-2026-10-24-r20/EGA_French_Current_Cumulative_Reader.tex) | [ZIP](https://github.com/KokunoYumeto/ega-fr/releases/download/ega-fr-2026-10-24-r20/EGA_French_Current_Cumulative_Reader_Source.zip) |
 | EGA 0–IV, lecteur cumulatif, édition diplomatique | [PDF](https://github.com/KokunoYumeto/ega-fr/releases/download/ega-fr-2026-11-15/EGA_French_Diplomatic_Cumulative_Reader.pdf) | [LaTeX](https://github.com/KokunoYumeto/ega-fr/releases/download/ega-fr-2026-10-24-r20/EGA_French_Diplomatic_Cumulative_Reader.tex) | [ZIP](https://github.com/KokunoYumeto/ega-fr/releases/download/ega-fr-2026-10-24-r20/EGA_French_Diplomatic_Cumulative_Reader_Source.zip) |
-| Notes mathématiques | [PDF](https://github.com/KokunoYumeto/ega-fr/releases/download/ega-fr-2026-11-15/EGA_French_Mathematical_Notes.pdf) | [LaTeX](https://github.com/KokunoYumeto/ega-fr/releases/download/ega-fr-2026-10-24-r20/EGA_French_Mathematical_Notes.tex) | [ZIP](https://github.com/KokunoYumeto/ega-fr/releases/download/ega-fr-2026-10-24-r20/EGA_French_Mathematical_Notes_Source.zip) |
+| Notes mathématiques (58 notices, 9 décembre 2026) | [PDF](https://github.com/KokunoYumeto/ega-fr/releases/download/ega-fr-2026-11-15/EGA_French_Mathematical_Notes_20261209.pdf) | [LaTeX](https://github.com/KokunoYumeto/ega-fr/releases/download/ega-fr-2026-11-15/EGA_French_Mathematical_Notes_20261209.tex) | [ZIP](https://github.com/KokunoYumeto/ega-fr/releases/download/ega-fr-2026-11-15/EGA_French_Mathematical_Notes_Source_20261209.zip) |
 | EGA IV, partie 1, édition corrigée | [PDF](https://github.com/KokunoYumeto/ega-fr/releases/download/ega-fr-2026-11-15/EGA_IV1_French_Current_Standalone_Reader.pdf) | [LaTeX](https://github.com/KokunoYumeto/ega-fr/releases/download/ega-fr-2026-10-24-r20/EGA_IV1_French_Current_Standalone_Reader.tex) | [ZIP](https://github.com/KokunoYumeto/ega-fr/releases/download/ega-fr-2026-10-24-r20/EGA_IV1_French_Current_Standalone_Reader_Source.zip) |
 | EGA IV, partie 1, édition diplomatique | [PDF](https://github.com/KokunoYumeto/ega-fr/releases/download/ega-fr-2026-11-15/EGA_IV1_French_Diplomatic_Standalone_Reader.pdf) | [LaTeX](https://github.com/KokunoYumeto/ega-fr/releases/download/ega-fr-2026-10-24-r20/EGA_IV1_French_Diplomatic_Standalone_Reader.tex) | [ZIP](https://github.com/KokunoYumeto/ega-fr/releases/download/ega-fr-2026-10-24-r20/EGA_IV1_French_Diplomatic_Standalone_Reader_Source.zip) |
 | EGA IV, partie 2, édition corrigée | [PDF](https://github.com/KokunoYumeto/ega-fr/releases/download/ega-fr-2026-11-15/EGA_IV2_French_Current_Standalone_Reader.pdf) | [LaTeX](https://github.com/KokunoYumeto/ega-fr/releases/download/ega-fr-2026-10-24-r20/EGA_IV2_French_Current_Standalone_Reader.tex) | [ZIP](https://github.com/KokunoYumeto/ega-fr/releases/download/ega-fr-2026-10-24-r20/EGA_IV2_French_Current_Standalone_Reader_Source.zip) |
