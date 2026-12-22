@@ -15,9 +15,10 @@ d'OpenAI Codex, d'après les fascicules originaux, librement consultables sur
 préparation des sources et l'assemblage des éditions sont documentés pour GPT-5.6 Sol (septembre 2026), puis pour
 GPT-6 Astra (effort Ultra, depuis octobre 2026).
 
-Depuis le 1er novembre 2026, la transcription est vérifiée page par page sur les numérisations Numdam des fascicules
-imprimés, par Claude Opus 5.5 (Anthropic, effort non enregistré) ; l'historique des commits indique les parties déjà vérifiées. Les
-corrections de transcription entrent dans les deux éditions ; l'édition diplomatique garde les coquilles de
+Du 1er au 5 novembre 2026, toute la transcription (EGA 0 à IV, pages liminaires et finales) a été vérifiée page par page
+sur les numérisations Numdam des fascicules imprimés, par Claude Opus 5.5 (Anthropic, effort max) : 327 lots, 25 385
+modifications ([registres](raw/scan_check_20261101/README.md)). Les
+corrections de transcription sont entrées dans les deux éditions ; l'édition diplomatique garde les coquilles de
 l'imprimé.
 
 Les **Notes mathématiques**, un texte séparé de 58 notices, exposent les hypothèses, arguments et références utiles
@@ -29,7 +30,7 @@ d'une relecture des sources, puis vérifiée sur la numérisation de l'imprimé.
 
 ## État
 
-La transcription est complète. Des erreurs peuvent subsister ; la vérification page par page se poursuit. Les PDF de la
+La transcription est complète et a été vérifiée page par page sur l'imprimé. Des erreurs peuvent subsister. Les PDF de la
 publication du 15 novembre 2026 contiennent les corrections de novembre. Les Notes mathématiques ont été reconstruites le 9 décembre 2026 (58 notices) ; la version
 du 15 novembre reste téléchargeable dans la même publication.
 
